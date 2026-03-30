@@ -17147,6 +17147,234 @@
             "name": "USP \"Hologram\" StatTrack",
             "value": "6",
             "collection": "winter_tale"
+        },
+        {
+          "id": 240328,
+          "name": "AWM \"Jade Stone\"",
+          "value": "5",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 240329,
+          "name": "Desert Eagle \"Jade Stone\"",
+          "value": "6",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 240330,
+          "name": "M4A1 \"Jade Stone\"",
+          "value": "6",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 240331,
+          "name": "Butterfly \"Jade Stone\"",
+          "value": "6",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 394,
+          "name": "Event Crate \"Year of the Horse\"",
+          "value": "1",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 395,
+          "name": "Event Case \"Year of the Horse\"",
+          "value": "7",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 1645,
+          "name": "Sticker \"Year of the Horse Silver\"",
+          "value": "3",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 1646,
+          "name": "Sticker \"Year of the Horse Diamond\"",
+          "value": "4",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 1240328,
+          "name": "AWM \"Jade Stone\" StatTrack",
+          "value": "5",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 1240329,
+          "name": "Desert Eagle \"Jade Stone\" StatTrack",
+          "value": "6",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 1240330,
+          "name": "M4A1 \"Jade Stone\" StatTrack",
+          "value": "6",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 10240323,
+          "name": "S1 FabM \"Cloud Lily\"",
+          "value": "3",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 10240324,
+          "name": "S1 Five Seven \"Burning Mist\"",
+          "value": "4",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 10240325,
+          "name": "S1 Mallard \"Ink Wash\"",
+          "value": "5",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 10240326,
+          "name": "S1 AKR12 \"Year of the Horse\"",
+          "value": "6",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 10240327,
+          "name": "S1 Mantis \"Ink Wash\"",
+          "value": "6",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 11240323,
+          "name": "S1 FabM \"Cloud Lily\" StatTrack",
+          "value": "3",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 11240324,
+          "name": "S1 Five Seven \"Burning Mist\" StatTrack",
+          "value": "4",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 11240325,
+          "name": "S1 Mallard \"Ink Wash\" StatTrack",
+          "value": "5",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 11240326,
+          "name": "S1 AKR12 \"Year of the Horse\" StatTrack",
+          "value": "6",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 20240323,
+          "name": "S2 FabM \"Cloud Lily\"",
+          "value": "3",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 20240324,
+          "name": "S2 Five Seven \"Burning Mist\"",
+          "value": "4",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 20240325,
+          "name": "S2 Mallard \"Ink Wash\"",
+          "value": "5",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 20240326,
+          "name": "S2 AKR12 \"Year of the Horse\"",
+          "value": "6",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 20240327,
+          "name": "S2 Mantis \"Ink Wash\"",
+          "value": "6",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 21240323,
+          "name": "S2 FabM \"Cloud Lily\" StatTrack",
+          "value": "3",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 21240324,
+          "name": "S2 Five Seven \"Burning Mist\" StatTrack",
+          "value": "4",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 21240325,
+          "name": "S2 Mallard \"Ink Wash\" StatTrack",
+          "value": "5",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 21240326,
+          "name": "S2 AKR12 \"Year of the Horse\" StatTrack",
+          "value": "6",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 30240323,
+          "name": "S3 FabM \"Cloud Lily\"",
+          "value": "3",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 30240324,
+          "name": "S3 Five Seven \"Burning Mist\"",
+          "value": "4",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 30240325,
+          "name": "S3 Mallard \"Ink Wash\"",
+          "value": "5",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 30240326,
+          "name": "S3 AKR12 \"Year of the Horse\"",
+          "value": "6",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 30240327,
+          "name": "S3 Mantis \"Ink Wash\"",
+          "value": "6",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 31240323,
+          "name": "S3 FabM \"Cloud Lily\" StatTrack",
+          "value": "3",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 31240324,
+          "name": "S3 Five Seven \"Burning Mist\" StatTrack",
+          "value": "4",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 31240325,
+          "name": "S3 Mallard \"Ink Wash\" StatTrack",
+          "value": "5",
+          "collection": "year_of_the_horse"
+        },
+        {
+          "id": 31240326,
+          "name": "S3 AKR12 \"Year of the Horse\" StatTrack",
+          "value": "6",
+          "collection": "year_of_the_horse"
         }
     ]
 }
